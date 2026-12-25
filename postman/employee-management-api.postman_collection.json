@@ -1,0 +1,63 @@
+{
+  "info": {
+    "name": "Employee Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create employee",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:8080/api/employees",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Ravi\", \"email\": \"ravi@example.com\", \"department\": \"Engineering\", \"designation\": \"Developer\", \"salary\": 600000}"
+        }
+      }
+    },
+    {
+      "name": "List employees",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/employees?page=0&size=10&sortBy=name&direction=asc"
+      }
+    },
+    {
+      "name": "Get employee",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/employees/1"
+      }
+    },
+    {
+      "name": "Update employee",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "http://localhost:8080/api/employees/1",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Ravi Kumar\", \"email\": \"ravi@example.com\", \"department\": \"Engineering\", \"designation\": \"Senior Developer\", \"salary\": 700000}"
+        }
+      }
+    },
+    {
+      "name": "Delete employee",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/api/employees/1"
+      }
+    }
+  ]
+}
